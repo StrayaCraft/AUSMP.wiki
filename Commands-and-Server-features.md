@@ -14,7 +14,7 @@ To add another player to access the chest right click on protected sign then exe
 
 ## **Dynmap**
 
-Dynmap is a Google Maps-like map for your Minecraft server that can be viewed in a browser. Easy to set up when making use of Dynmap's integrated webserver which works out-of-the-box, while also available to be integrated into existing websites running on Apache and the like. Dynmap can render your worlds using different renderers, some suitable for performance, some for high detail.
+Dynmap is a Google Maps-like map for your Minecraft server that can be viewed in a browser. integrated webserver which works out-of-the-box, while also available to be integrated into existing websites running on Apache and the like. Dynmap can render your worlds using different renderers, some suitable for performance, some for high detail.
 
 ![t](https://i.imgur.com/DKpQTP9.png)
 
